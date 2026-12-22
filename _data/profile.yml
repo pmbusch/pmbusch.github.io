@@ -15,7 +15,7 @@ credentials:
 # scraping, so these are updated by hand from the profile URL below —
 # there's no reliable way to auto-fetch them on a static GitHub Pages site
 # without a scraper that's fragile and likely against Scholar's terms.
-# Update from: https://scholar.google.cl/citations?user=1klIiDgAAAAJ&hl=es&oi=ao
+# Update from: https://scholar.google.cl/citations?user=Xj2H6cMAAAAJ&hl=en&oi=ao
 scholar_stats:
   h_index: 9
   citations: 540
@@ -26,7 +26,7 @@ links:
     url: "mailto:pmbusch@uc.cl"
     icon: email
   - label: "Google Scholar"
-    url: "https://scholar.google.cl/citations?user=1klIiDgAAAAJ&hl=es&oi=ao"
+    url: "https://scholar.google.cl/citations?user=Xj2H6cMAAAAJ&hl=en&oi=ao"
     icon: scholar
   - label: "ORCID"
     url: "https://orcid.org/0000-0002-9069-1401"
